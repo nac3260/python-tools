@@ -40,7 +40,7 @@ def main():
 
     # NOTE: Take user input and get the Drive Name
     # Currently default it to E drive
-    voice_recorder_drive = "E"
+    voice_recorder_drive = input("Voice Recorder Drive Letter: ")
 
     # Try to read through the drive
     full_file_list = walk_drive("{}:/".format(voice_recorder_drive))
